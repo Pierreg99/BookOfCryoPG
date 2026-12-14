@@ -36,5 +36,19 @@ What does it take to build not merely software, but an interconnected technical 
 | 8 | Eine Welt aus Regeln | A world made of rules |
 | 9 | Die Verantwortung wächst mit dem System | Responsibility grows with the system |
 
+## Band III / Volume III — Die Anfänge und das Netz / Origins and Connections
+
+![Expanded historical timeline, August–December 2026](art/origins.svg)
+
+[🇩🇪 Band III lesen](book/WAVE03-DE.md) · [🇬🇧 Read Volume III](book/WAVE03-EN.md) · [Quellen / Evidence](WAVE03-EVIDENCE.md)
+
+| Kapitel / Chapter | Deutsch | English |
+|---|---|---|
+| 10 | Bevor das Netz sichtbar wurde | Before the network became visible |
+| 11 | Die Brücke zwischen den Welten | The bridge between worlds |
+| 12 | Zwei Arten von Geschwindigkeit | Two kinds of speed |
+
+**Erweiterter Quellenzeitraum / Expanded evidence window:** 16 August–14 December 2026, 120 calendar days between UTC dates. Earlier timeline: historical snapshot. No measured labor duration.
+
 ## Editorial standard / Redaktioneller Standard
 Stand / As of: **2026-12-14**. Illustrations are symbolic, not screenshots. Commit intervals are not measured labor time; neither merge nor file existence proves production readiness. No private repositories, personal details, or private conversations are published. / Illustrationen sind symbolisch, keine Screenshots. Commit-Zeitfenster sind keine Arbeitszeitmessung; weder Merge noch Dateiexistenz beweisen Produktionsreife. Keine privaten Repositories, persönlichen Daten oder privaten Gespräche werden veröffentlicht.
