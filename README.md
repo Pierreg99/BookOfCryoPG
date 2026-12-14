@@ -24,5 +24,17 @@ What does it take to build not merely software, but an interconnected technical 
 | 5 — The price of speed | [Der Preis der Geschwindigkeit](book/DE.md#5-der-preis-der-geschwindigkeit) | [The price of speed](book/EN.md#5-the-price-of-speed) |
 | 6 — The unfinished future | [Die unvollendete Zukunft](book/DE.md#6-die-unvollendete-zukunft) | [The unfinished future](book/EN.md#6-the-unfinished-future) |
 
+## Band II / Volume II — Die Welt hinter dem Code / The World Behind the Code
+
+![Symbolic landscape of four technical domains](art/world-behind-code.svg)
+
+[🇩🇪 Band II lesen](book/WAVE02-DE.md) · [🇬🇧 Read Volume II](book/WAVE02-EN.md) · [Quellen / Evidence](WAVE02-EVIDENCE.md)
+
+| Kapitel / Chapter | Deutsch | English |
+|---|---|---|
+| 7 | Der Horizont bewegt sich | The horizon moves |
+| 8 | Eine Welt aus Regeln | A world made of rules |
+| 9 | Die Verantwortung wächst mit dem System | Responsibility grows with the system |
+
 ## Editorial standard / Redaktioneller Standard
 Stand / As of: **2026-12-14**. Illustrations are symbolic, not screenshots. Commit intervals are not measured labor time; neither merge nor file existence proves production readiness. No private repositories, personal details, or private conversations are published. / Illustrationen sind symbolisch, keine Screenshots. Commit-Zeitfenster sind keine Arbeitszeitmessung; weder Merge noch Dateiexistenz beweisen Produktionsreife. Keine privaten Repositories, persönlichen Daten oder privaten Gespräche werden veröffentlicht.
